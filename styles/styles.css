@@ -1,0 +1,43 @@
+body {
+            font-family: Arial, Arial, Helvetica, sans-serif sans-serif;
+            font-size: 15px;
+            Color: red;
+            background-color: tan;
+
+        }
+        li {
+            font-size: 14px;
+            font-style: italic;
+            font-weight: normal;
+        }
+        a {
+            text-decoration: none;
+            color: blue;
+        }
+
+        .bold {
+            font-weight: bold;
+            font-style:normal;
+        }
+        .underline {
+            text-decoration: underline;
+        }
+
+        .basketballbg {
+            background-image: url("../Images/basketball_background.jpeg");
+        }
+
+        .box1{
+            border-width: 1px;
+            border-style: solid;
+            border-color: black;
+
+        }
+
+        .box2{
+            padding: 5px;
+        }
+
+        .box3{
+            margin: 10;
+        }
